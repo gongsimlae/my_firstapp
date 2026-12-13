@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사상체질 검사</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <section id="screen-start" class="screen">
+      <h1>사상체질 검사</h1>
+      <p class="sub">태양인 · 태음인 · 소양인 · 소음인</p>
+      <p>24개의 문항에 평소 나의 모습을 떠올리며 답해 보세요. 약 3분이 걸립니다.</p>
+      <p class="note">※ 이 검사는 재미와 참고용이며 의학적 진단이 아닙니다. 정확한 체질 판정은 한의사와 상담하세요.</p>
+      <button id="btn-start" class="primary">검사 시작</button>
+      <button id="btn-resume" class="ghost" hidden>이어서 하기</button>
+    </section>
+
+    <section id="screen-quiz" class="screen" hidden>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <p id="q-count" class="q-count"></p>
+      <h2 id="q-text"></h2>
+      <div id="choices" class="choices"></div>
+      <div class="nav">
+        <button id="btn-prev" class="ghost">이전</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen" hidden>
+      <p class="sub">나의 사상체질은</p>
+      <h1 id="r-name"></h1>
+      <p id="r-mix" class="mix" hidden></p>
+      <p id="r-desc"></p>
+      <h3>잘 맞는 음식</h3>
+      <p id="r-good"></p>
+      <h3>주의할 음식</h3>
+      <p id="r-bad"></p>
+      <h3>생활 팁</h3>
+      <p id="r-tip"></p>
+      <h3>체질별 점수</h3>
+      <div id="r-bars"></div>
+      <p class="note">※ 참고용 결과이며 의학적 진단이 아닙니다.</p>
+      <button id="btn-retry" class="primary">다시 검사하기</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+:root {
+  --bg: #f4f1ea;
+  --ink: #2b2b2b;
+  --muted: #6b6b6b;
+  --accent: #3b6e5a;
+  --taeyang: #d9534f;
+  --taeeum: #8a6d3b;
+  --soyang: #e8a33d;
+  --soeum: #4a90b8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 22px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .08);
+  align-self: flex-start;
+}
+[hidden] { display: none !important; }
+h1 { margin: 0 0 4px; font-size: 1.8rem; }
+h2 { font-size: 1.2rem; margin: 8px 0 18px; min-height: 3.2em; }
+h3 { margin: 20px 0 4px; font-size: 1rem; color: var(--accent); }
+.sub { color: var(--muted); margin: 0 0 12px; }
+.note { font-size: .82rem; color: var(--muted); }
+.mix { background: #f0f5f2; padding: 8px 12px; border-radius: 8px; font-size: .92rem; }
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 12px 16px;
+}
+button.primary {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  margin-top: 12px;
+}
+button.ghost { width: 100%; margin-top: 8px; color: var(--muted); }
+.progress { height: 6px; background: #e6e6e6; border-radius: 3px; overflow: hidden; }
+#progress-bar { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.q-count { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+.choices { display: grid; gap: 8px; }
+.choices button { text-align: left; }
+.choices button:hover, .choices button.sel { border-color: var(--accent); background: #eef5f1; }
+.nav { margin-top: 12px; }
+.bar-row { display: grid; grid-template-columns: 56px 1fr 40px; gap: 8px; align-items: center; margin: 6px 0; font-size: .9rem; }
+.bar-track { background: #eee; border-radius: 6px; height: 14px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 6px; }
