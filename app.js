@@ -197,4 +197,10 @@
   var saved = load();
   $('btn-resume').hidden = !(saved && saved.answers.length > 0);
   show('screen-start');
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* ignore */ });
+    });
+  }
 })();

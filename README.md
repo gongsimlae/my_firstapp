@@ -9,3 +9,6 @@
 python3 -m http.server 8000
 # http://localhost:8000
 ```
+
+## PWA
+홈 화면에 설치할 수 있고 오프라인에서도 동작합니다. 서비스 워커는 HTTPS 또는 `localhost`에서만 등록되므로 `file://`이 아닌 서버로 여세요. 앱 파일을 바꾸면 `sw.js`의 `CACHE` 버전을 올려야 사용자에게 갱신됩니다.
